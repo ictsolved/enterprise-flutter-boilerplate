@@ -1,0 +1,31 @@
+targets:
+  $default:
+    builders:
+      # Localization builder
+      boilerplate:localization_builder:
+        enabled: true
+        generate_for:
+          - assets/locales/*.json
+
+      # Asset generator
+      boilerplate:asset_generator:
+        enabled: true
+        generate_for:
+          - assets/**/*
+
+builders:
+  localization_builder:
+    import: "package:boilerplate/core/services/localization_builder.dart"
+    builder_factories: ["localizationBuilder"]
+    build_extensions: {"assets/locales/en.json": ["lib/core/services/localization.g.dart"]}
+    build_to: source
+    auto_apply: dependents
+    applies_builders: ["source_gen|combining_builder"]
+
+  asset_generator:
+    import: "package:boilerplate/core/common/asset_generator.dart"
+    builder_factories: ["assetGenerator"]
+    build_extensions: {"assets/**": ["lib/core/common/assets.g.dart"]}
+    build_to: source
+    auto_apply: dependents
+    applies_builders: ["source_gen|combining_builder"]

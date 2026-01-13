@@ -1,0 +1,62 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:3543926395231109432",
+      "lastPropertyId": "7:5344450062074295153",
+      "name": "PostEntity",
+      "properties": [
+        {
+          "id": "1:9109107317520500625",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:665765521821902218",
+          "name": "userId",
+          "type": 6
+        },
+        {
+          "id": "3:2430794251562535827",
+          "name": "title",
+          "type": 9
+        },
+        {
+          "id": "4:6541146028318095210",
+          "name": "body",
+          "type": 9
+        },
+        {
+          "id": "5:205039060568642925",
+          "name": "isSynced",
+          "type": 1
+        },
+        {
+          "id": "6:89084934704960612",
+          "name": "lastModified",
+          "type": 10
+        },
+        {
+          "id": "7:5344450062074295153",
+          "name": "createdAt",
+          "type": 10
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "1:3543926395231109432",
+  "lastIndexId": "0:0",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}
